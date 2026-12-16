@@ -1,0 +1,53 @@
+name: Aplicar identidade visual V0.99.22
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/oa-visual-v09922.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  atualizar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Aplicar atualização pontual
+        run: |
+          python3 - <<'PY'
+          from pathlib import Path
+          import re, hashlib
+          p=Path('index.html')
+          raw=p.read_bytes()
+          s=raw.decode('utf-8')
+          if 'id="oa-operational-v09922"' in s:
+              print('Já aplicado')
+              raise SystemExit(0)
+          assert hashlib.sha1(b'blob '+str(len(raw)).encode()+b'\0'+raw).hexdigest() == 'd0dd0233f9f30c56160e0d40912975b19d092ddd', 'Base diferente; sem alterações'
+          css="<style id=\"oa-operational-v09922\">\nhtml[data-theme90=\"PRF\"]{--oa-photo:url(\"https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/PRF_do_Brasil_na_BR-343.JPG/1280px-PRF_do_Brasil_na_BR-343.JPG\")}\nhtml[data-theme90=\"PF\"]{--oa-photo:url(\"https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/DPF_Mapa_Operacao_Carne_Fraca_2017_03_17_1.jpg/960px-DPF_Mapa_Operacao_Carne_Fraca_2017_03_17_1.jpg\")}\nhtml[data-theme90=\"PPF\"]{--oa-photo:url(\"https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Penitenci%C3%A1ria_de_seguran%C3%A7a_m%C3%A1xima_federal_no_DF_%2838217809376%29.jpg/960px-Penitenci%C3%A1ria_de_seguran%C3%A7a_m%C3%A1xima_federal_no_DF_%2838217809376%29.jpg\")}\nhtml[data-theme90=\"PMDF\"]{--oa-photo:url(\"https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/PMDF_entrega_216_viaturas_e_22_%C3%B4nibus_novos_em_solenidade.jpg/960px-PMDF_entrega_216_viaturas_e_22_%C3%B4nibus_novos_em_solenidade.jpg\")}\n.workspace>header{isolation:isolate}\n.workspace>header::before{content:\"\";position:absolute;inset:0 0 0 auto;width:52%;z-index:-1;pointer-events:none;background-image:linear-gradient(90deg,var(--oa-dark),transparent 55%),linear-gradient(0deg,#0006,#0003),var(--oa-photo,none);background-size:cover;background-position:center,center,center 55%;opacity:.45;filter:saturate(.72)}\n.workspace>header::after{display:none}\n.workspace>header .oa99-workspace{background:var(--oa-dark);border:1px solid var(--line);border-radius:10px;padding:9px 13px}\n.oa90-banner{position:relative;overflow:hidden;isolation:isolate}\n.oa90-banner::before{display:none}\n.oa90-banner::after{content:\"\";position:absolute;inset:0 auto 0 0;width:69%;pointer-events:none;z-index:-1;background-image:linear-gradient(90deg,var(--oa-dark) 0%,transparent 48%,var(--panel) 100%),linear-gradient(0deg,#0008,#0005),var(--oa-photo,none);background-size:cover;background-position:center,center,center 57%;opacity:.44;filter:saturate(.72)}\n.oa90-banner>div,.oa90-banner>img{position:relative;z-index:1}\n.oa90-banner h2,.oa90-banner p,.oa90-banner .oa90-eyebrow{text-shadow:0 2px 8px #000}\n.oa90-banner .oa90-answers button{min-height:44px}\n.oa90-banner .oa90-answers button:not(:first-child){background:var(--oa-dark)}\n.oa90-banner img{border-radius:12px;box-shadow:0 12px 30px #0006}\n.oa-photo-credits{font-size:11px;color:var(--muted);margin-top:12px;line-height:1.5}\n.oa-photo-credits summary{cursor:pointer;width:fit-content}\n.oa-photo-credits a{color:var(--oa-secondary);overflow-wrap:anywhere}\n.oa-photo-credits p{font-size:11px!important;margin:4px 0;text-shadow:none!important}\n.oa99-choice{transition:transform .18s ease,border-color .18s ease,box-shadow .18s ease}\n@media(hover:hover) and (pointer:fine){.oa99-choice:hover{transform:translateY(-2px);border-color:var(--choice);box-shadow:0 8px 24px #0004}}\n@media(max-width:800px){.workspace>header::before{width:55%;opacity:.27}.oa90-banner::after{width:100%;background-position:center,center,center 30%;opacity:.30}.oa90-banner .oa90-answers button{min-width:0;white-space:normal}.oa90-banner img{max-height:190px}}\n@media(prefers-reduced-motion:reduce){.oa99-choice{transition:none!important;transform:none!important}}\n@media print{.oa90-banner::after,.workspace>header::before,.oa-photo-credits{display:none}}\n</style>"
+          credits="<details class=\"oa-photo-credits\"><summary>Créditos das fotografias</summary><div><p>PRF: <a href=\"https://commons.wikimedia.org/wiki/File:PRF_do_Brasil_na_BR-343.JPG\" target=\"_blank\" rel=\"noopener\">Moacir Ximenes</a> · <a href=\"https://creativecommons.org/licenses/by/3.0/br/\" target=\"_blank\" rel=\"noopener\">CC BY 3.0 BR</a></p><p>PF: <a href=\"https://commons.wikimedia.org/wiki/File:DPF_Mapa_Operacao_Carne_Fraca_2017_03_17_1.jpg\" target=\"_blank\" rel=\"noopener\">Valter Campanato/Agência Brasil</a> · <a href=\"https://creativecommons.org/licenses/by/2.0/\" target=\"_blank\" rel=\"noopener\">CC BY 2.0</a></p><p>PPF: <a href=\"https://commons.wikimedia.org/wiki/File:Penitenci%C3%A1ria_de_seguran%C3%A7a_m%C3%A1xima_federal_no_DF_(38217809376).jpg\" target=\"_blank\" rel=\"noopener\">Valter Campanato/Agência Brasil</a> · <a href=\"https://creativecommons.org/licenses/by/2.0/\" target=\"_blank\" rel=\"noopener\">CC BY 2.0</a></p><p>PMDF: <a href=\"https://commons.wikimedia.org/wiki/File:PMDF_entrega_216_viaturas_e_22_%C3%B4nibus_novos_em_solenidade.jpg\" target=\"_blank\" rel=\"noopener\">Vinícius de Melo/Agência Brasília</a> · <a href=\"https://creativecommons.org/licenses/by/2.0/\" target=\"_blank\" rel=\"noopener\">CC BY 2.0</a></p><p>Recorte e tonalização por CSS. Plataforma educacional independente, sem vínculo oficial.</p></div></details>"
+          pat=r'<style id="oa-operational-v09917">[\s\S]*?</style>'
+          s,n=re.subn(pat,lambda _: css,s)
+          assert n==1
+          marker='</div></div><img id="oa90HeroArt"'
+          assert s.count(marker)==1
+          s=s.replace(marker,'</div>'+credits+'</div><img id="oa90HeroArt"')
+          for old,new in [('APROVAÇÃO <small>V0.99.14</small>','APROVAÇÃO <small>V0.99.22</small>'),('CENTRAL DE PREPARAÇÃO / V0.99.14','CENTRAL DE PREPARAÇÃO / V0.99.22'),('ACADEMIA DE FORMAÇÃO / CENTRAL V0.99</span>','ACADEMIA DE FORMAÇÃO / CENTRAL V0.99.22</span>')]:
+              assert s.count(old)==1
+              s=s.replace(old,new)
+          assert '--oa-operational-art' not in s and 'Créditos das fotografias' in s
+          assert s.count('<script')==raw.decode('utf-8').count('<script')
+          assert s.count('</script>')==raw.decode('utf-8').count('</script>')
+          p.write_bytes(s.encode('utf-8'))
+          print('Quatro temas atualizados; estrutura dos scripts preservada.')
+          
+          PY
+      - name: Publicar alteração validada
+        run: |
+          if git diff --quiet -- index.html; then exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add index.html
+          git commit -m "V0.99.22: fotografias licenciadas e identidade visual profissional"
+          git push origin HEAD:main
