@@ -1,0 +1,85 @@
+name: Consolidar estudos V0.99.22
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/oa-estudo-v09922.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: oa-estudo-v09922
+  cancel-in-progress: false
+jobs:
+  atualizar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Aplicar e validar sem alterar banco e imagens
+        run: |
+          python3 - <<'PY'
+          from pathlib import Path
+          import re, hashlib, json, base64, subprocess, tempfile
+          p=Path('index.html')
+          raw=p.read_bytes()
+          original=raw.decode('utf-8')
+          if 'id="oa22-study-start"' in original:
+              print('Atualização já aplicada.')
+              raise SystemExit(0)
+          assert hashlib.sha1(b'blob '+str(len(raw)).encode()+b'\0'+raw).hexdigest()=='94f790f4a22868f1a87223e7050770cdb2f16d0d', 'Base diferente; nenhuma alteração aplicada'
+          s=original
+          def replace(old,new):
+              global s
+              assert s.count(old)==1, old[:100]
+              s=s.replace(old,new)
+          replace('<title>Operação Aprovação | Central de estudos</title>','<title>Operação Aprovação | Central de estudos V0.99.22</title><meta name="theme-color" content="#081421"><link rel="manifest" href="./manifest.webmanifest"><link rel="apple-touch-icon" href="./oa-icon-192.png">')
+          replace('OPERAÇÃO APROVAÇÃO • V0.99.17','OPERAÇÃO APROVAÇÃO • V0.99.22')
+          replace('OPERAÇÃO APROVAÇÃO / V0.90 • Aplicativo local','OPERAÇÃO APROVAÇÃO / V0.99.22 • Aplicativo local')
+          replace('Projeto independente · Beta visual V0.99.17 · PDFs externos e instalação PWA dependem do pacote completo hospedado.','Projeto independente · V0.99.22 · Banco digital autoral · PDFs e anexos dependem dos arquivos publicados. Dados locais: faça backups.')
+          css='''<style id="oa22-study-start">.oa22-start{border-color:var(--accent);background:linear-gradient(125deg,var(--panel),var(--bg))}.oa22-start h2{margin:9px 0}.oa22-start p{margin:8px 0 14px}.oa22-actions{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:9px}.oa22-actions a,.oa22-actions button{display:flex;align-items:center;justify-content:center;text-align:center;min-height:44px;margin:0;padding:10px;white-space:normal;overflow-wrap:anywhere}@media(max-width:650px){.oa22-actions{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:340px){.oa22-actions{grid-template-columns:1fr}}</style>'''
+          replace('</head>',css+'</head>')
+          panel='''<section class="panel oa22-start" aria-labelledby="oa22-start-title"><div class="eyebrow">V0.99.22 / PRIMEIRA MISSÃO</div><h2 id="oa22-start-title">Começar a estudar</h2><p>Selecione seu concurso e siga o plano de hoje. Seus registros continuam separados por carreira.</p><div class="oa22-actions"><button type="button" class="primary" id="oa22-plan">Gerar plano de 60 min</button><a class="actionlink" href="#aulas">Estudar teoria</a><a class="actionlink" href="#questoes">Resolver questões</a><a class="actionlink" href="#flashcards">Revisar flashcards</a><a class="actionlink" href="#simulados">Fazer simulado</a><a class="actionlink" href="#radar">Corrigir erros</a></div><p class="foot">5.000 questões autorais no catálogo geral; a quantidade por concurso varia. Material em revisão editorial, não substitui o edital.</p></section>'''
+          replace('<section class="panel oa-mastery">',panel+'<section class="panel oa-mastery">')
+          replace('<h2>Missões e materiais</h2></div>','<h2>Missões e materiais</h2></div><p class="foot">Os PDFs, provas anteriores e importador de questões são arquivos complementares. Se ainda não estiverem publicados, utilize as aulas e questões digitais incorporadas neste aplicativo.</p>')
+          replace('O núcleo do app pode funcionar offline após o primeiro carregamento web. PDFs consultados podem ser armazenados em cache; o ZIP contém todos os PDFs. Faça backups antes de trocar de endereço.','O núcleo digital pode funcionar offline após o primeiro carregamento online e a instalação do cache. Fotografias externas e anexos não estão garantidos offline. Faça backups antes de trocar de endereço.')
+          js='''<script id="oa22-study-start-script">(()=>{const plan=document.getElementById("oa22-plan");plan.addEventListener("click",()=>{location.hash="planejamento";document.getElementById("oaPlanMinutes").value="60";document.getElementById("oaPlanBlock").value="30";document.getElementById("oaPlanGenerate").click()});})();</script>'''
+          replace('</body>',js+'</body>')
+          art=r'data:image/[^;]+;base64,[A-Za-z0-9+/=]+'
+          assert re.findall(art,original)==re.findall(art,s), 'Imagens alteradas'
+          scripts=r'<script(?:\s[^>]*)?>([\s\S]*?)</script>'
+          before=re.findall(scripts,original)
+          after=re.findall(scripts,s)
+          assert len(after)==len(before)+1
+          assert after[0]==before[0].replace('OPERAÇÃO APROVAÇÃO • V0.99.17','OPERAÇÃO APROVAÇÃO • V0.99.22')
+          assert after[1:len(before)]==before[1:]
+          for code in after:
+              with tempfile.NamedTemporaryFile(suffix='.js',mode='w',encoding='utf-8') as tmp:
+                  tmp.write(code); tmp.flush()
+                  subprocess.run(['node','--check',tmp.name],check=True)
+          png=base64.b64decode(re.search(r'data:image/png;base64,([A-Za-z0-9+/=]+)',original)[1])
+          assert png[:8]==b'\x89PNG\r\n\x1a\n' and int.from_bytes(png[16:20],'big')==192 and int.from_bytes(png[20:24],'big')==192
+          Path('oa-icon-192.png').write_bytes(png)
+          manifest={'id':'./','name':'Operação Aprovação','short_name':'Aprovação','lang':'pt-BR','start_url':'./index.html','scope':'./','display':'standalone','background_color':'#081421','theme_color':'#081421','icons':[{'src':'./oa-icon-192.png','sizes':'192x192','type':'image/png','purpose':'any'}]}
+          Path('manifest.webmanifest').write_text(json.dumps(manifest,ensure_ascii=False,indent=2),encoding='utf-8')
+          sw='''"use strict";
+          const CACHE="oa-shell-v09922-1";
+          const CORE=["./index.html","./manifest.webmanifest","./oa-icon-192.png"];
+          self.addEventListener("install",e=>e.waitUntil(caches.open(CACHE).then(c=>c.addAll(CORE)).then(()=>self.skipWaiting())));
+          self.addEventListener("activate",e=>e.waitUntil(caches.keys().then(keys=>Promise.all(keys.filter(k=>k.startsWith("oa-shell-")&&k!==CACHE).map(k=>caches.delete(k)))).then(()=>self.clients.claim())));
+          self.addEventListener("fetch",e=>{const r=e.request,u=new URL(r.url);if(r.method!=="GET"||u.origin!==self.location.origin||!u.href.startsWith(self.registration.scope))return;const home=u.pathname===new URL("./",self.registration.scope).pathname||u.pathname===new URL("./index.html",self.registration.scope).pathname;if(r.mode==="navigate"&&home){e.respondWith(fetch(r).then(resp=>{if(resp.ok){const clone=resp.clone();return caches.open(CACHE).then(c=>c.put("./index.html",clone)).catch(()=>{}).then(()=>resp)}return resp}).catch(async()=>{const c=await caches.open(CACHE);return (await c.match("./index.html"))||new Response("Sem conexão. Abra online antes de usar offline.",{status:503})}));return}if(CORE.some(p=>new URL(p,self.registration.scope).href===u.href))e.respondWith(caches.open(CACHE).then(async c=>(await c.match(r))||fetch(r)));});
+          '''
+          Path('sw.js').write_text(sw,encoding='utf-8')
+          subprocess.run(['node','--check','sw.js'],check=True)
+          Path('GUIA_WEB.txt').write_text('OPERAÇÃO APROVAÇÃO V0.99.22\nAbra a versão HTTPS. Android: menu do navegador, Adicionar à tela inicial ou Instalar, se disponível. iPhone: Safari, Compartilhar, Adicionar à Tela de Início. Dados locais: exporte backups em Configurações. Cache do núcleo depende do primeiro carregamento online. Anexos e fotos externas não são garantidos offline. Instalação ainda depende de validação em aparelho real.\n',encoding='utf-8')
+          p.write_bytes(s.encode('utf-8'))
+          print('OK: banco original, scripts, artes incorporadas e chave local preservados; atalhos e cache adicionados.')
+          PY
+      - name: Publicar alteração validada
+        run: |
+          if git diff --quiet -- index.html; then exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add index.html manifest.webmanifest sw.js oa-icon-192.png GUIA_WEB.txt
+          git commit -m "V0.99.22: acesso imediato aos estudos e cache do núcleo"
+          git push origin HEAD:main
