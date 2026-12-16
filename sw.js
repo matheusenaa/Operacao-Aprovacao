@@ -1,6 +1,7 @@
 "use strict";
-const CACHE="oa-shell-v09928-1";
-const CORE=["./index.html","./manifest.webmanifest","./oa-icon-192.png","./oa-icon-512.png"];
+const CACHE="oa-shell-v09928-sentinela";
+const CORE=["./favicon.ico", "./index.html", "./manifest.webmanifest", "./sentinela-180.png", "./sentinela-192.png", "./sentinela-32.png", "./sentinela-48.png", "./sentinela-512.png", "./sentinela-mask-512.png"];
 self.addEventListener("install",e=>e.waitUntil(caches.open(CACHE).then(c=>c.addAll(CORE.map(p=>new Request(p,{cache:"reload"})))).then(()=>self.skipWaiting())));
 self.addEventListener("activate",e=>e.waitUntil(caches.keys().then(keys=>Promise.all(keys.filter(k=>k.startsWith("oa-shell-")&&k!==CACHE).map(k=>caches.delete(k)))).then(()=>self.clients.claim())));
 self.addEventListener("fetch",e=>{const r=e.request,u=new URL(r.url);if(r.method!=="GET"||u.origin!==self.location.origin||!u.href.startsWith(self.registration.scope))return;const home=u.pathname===new URL("./",self.registration.scope).pathname||u.pathname===new URL("./index.html",self.registration.scope).pathname;if(r.mode==="navigate"&&home){e.respondWith(fetch(r).then(resp=>{if(resp.status>=500)throw Error("offline");if(resp.ok){const clone=resp.clone();return caches.open(CACHE).then(c=>c.put("./index.html",clone)).catch(()=>{}).then(()=>resp)}return resp}).catch(async()=>{const c=await caches.open(CACHE);return (await c.match("./index.html"))||new Response("Sem conexão. Abra online antes de usar offline.",{status:503})}));return}if(CORE.some(p=>new URL(p,self.registration.scope).href===u.href))e.respondWith(caches.open(CACHE).then(async c=>(await c.match(r))||fetch(r)));});
+
