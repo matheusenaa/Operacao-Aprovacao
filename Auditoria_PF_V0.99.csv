@@ -1,0 +1,66 @@
+﻿concurso;codigo;disciplina;topico;candidatos;status;revisao
+PF;PF-01-01;Português;Interpretação, tipologia e gêneros;LP-001, LP-002, LP-003;Conferir conteúdo do grupo;Pendente
+PF;PF-01-02;Português;Ortografia e acentuação;LP-001, LP-002, LP-003;Conferir conteúdo do grupo;Pendente
+PF;PF-01-03;Português;Coesão, conectores e sentido;LP-001, LP-002, LP-003, LP-004;Conferir conteúdo do grupo;Pendente
+PF;PF-01-04;Português;Classes e flexão de palavras;LP-001, LP-002, LP-003;Conferir conteúdo do grupo;Pendente
+PF;PF-01-05;Português;Sintaxe, coordenação e subordinação;LP-001, LP-002, LP-003;Conferir conteúdo do grupo;Pendente
+PF;PF-01-06;Português;Pontuação, concordância e regência;LP-001, LP-002, LP-003;Conferir conteúdo do grupo;Pendente
+PF;PF-01-07;Português;Crase e colocação pronominal;LP-001, LP-002, LP-003;Conferir conteúdo do grupo;Pendente
+PF;PF-01-08;Português;Reescrita e equivalência;LP-001, LP-002, LP-003;Conferir conteúdo do grupo;Pendente
+PF;PF-01-09;Português;Redação oficial;LP-001, LP-002, LP-003;Conferir conteúdo do grupo;Pendente
+PF;PF-02-01;Direito Administrativo;Organização administrativa;DA-001, DA-002, DA-003;Conferir conteúdo do grupo;Pendente
+PF;PF-02-02;Direito Administrativo;Atos administrativos;DA-001, DA-002, DA-003;Conferir conteúdo do grupo;Pendente
+PF;PF-02-03;Direito Administrativo;Agentes públicos e regime jurídico;DA-001, DA-002, DA-003;Conferir conteúdo do grupo;Pendente
+PF;PF-02-04;Direito Administrativo;Poderes e abuso de poder;DA-001, DA-002, DA-003;Conferir conteúdo do grupo;Pendente
+PF;PF-02-05;Direito Administrativo;Controle e responsabilidade estatal;DA-001, DA-002, DA-003;Conferir conteúdo do grupo;Pendente
+PF;PF-02-06;Direito Administrativo;Licitações e contratos (atualizar regime legal);DA-001, DA-002, DA-003;Conferir conteúdo do grupo;Pendente
+PF;PF-02-07;Direito Administrativo;Regime jurídico-administrativo;DA-001, DA-002, DA-003;Conferir conteúdo do grupo;Pendente
+PF;PF-03-01;Direito Constitucional;Direitos e garantias fundamentais;DC-001, DC-002, DC-003, DC-004;Conferir conteúdo do grupo;Pendente
+PF;PF-03-02;Direito Constitucional;Direitos sociais, nacionalidade e direitos políticos;DC-001, DC-002, DC-003, DC-004;Conferir conteúdo do grupo;Pendente
+PF;PF-03-03;Direito Constitucional;Segurança pública;DC-001, DC-002, DC-003, DC-004;Conferir conteúdo do grupo;Pendente
+PF;PF-03-04;Direito Constitucional;Ordem social;DC-001, DC-002, DC-003, DC-004;Conferir conteúdo do grupo;Pendente
+PF;PF-03-05;Direito Constitucional;Poder Executivo, forma e sistema de governo;DC-001, DC-002, DC-003, DC-004;Conferir conteúdo do grupo;Pendente
+PF;PF-04-01;Direito Penal;Consumação, tentativa e institutos dos arts. 14–17;DP-001, DP-002, DP-003, DP-004, DP-005, DP-006, DP-007, DP-008, DP-010;Conferir conteúdo do grupo;Pendente
+PF;PF-04-02;Direito Penal;Princípios e aplicação da lei penal;DP-001, DP-002, DP-003, DP-004, DP-005, DP-006, DP-007, DP-008, DP-010;Conferir conteúdo do grupo;Pendente
+PF;PF-04-03;Direito Penal;Fato típico e ilicitude, excesso punível;DP-001, DP-002, DP-003, DP-004, DP-005, DP-006, DP-007, DP-008, DP-010;Conferir conteúdo do grupo;Pendente
+PF;PF-04-04;Direito Penal;Crimes contra pessoa, patrimônio, fé pública e administração;DP-001, DP-002, DP-003, DP-004, DP-005, DP-006, DP-007, DP-008, DP-010;Conferir conteúdo do grupo;Pendente
+PF;PF-05-01;Direito Processual Penal;Inquérito policial e garantias;DPP-001, DPP-002, DPP-003;Conferir conteúdo do grupo;Pendente
+PF;PF-05-02;Direito Processual Penal;Prova, preservação do local e nulidades;DPP-001, DPP-002, DPP-003;Conferir conteúdo do grupo;Pendente
+PF;PF-05-03;Direito Processual Penal;Reconhecimento, acareação, indícios e busca;DPP-001, DPP-002, DPP-003;Conferir conteúdo do grupo;Pendente
+PF;PF-05-04;Direito Processual Penal;Prisão em flagrante;DPP-001, DPP-002, DPP-003;Conferir conteúdo do grupo;Pendente
+PF;PF-06-01;Direitos Humanos;Constituição e sistema internacional;DH-001;Conferir conteúdo do grupo;Pendente
+PF;PF-06-02;Direitos Humanos;Genocídio, refugiados e discriminação;DH-001;Conferir conteúdo do grupo;Pendente
+PF;PF-06-03;Direitos Humanos;Tortura, desaparecimento forçado e regras da ONU para presos;DH-001;Conferir conteúdo do grupo;Pendente
+PF;PF-06-04;Direitos Humanos;Uso da força: Lei 13.060 e Decreto 12.341/2024;DH-001;Conferir conteúdo do grupo;Pendente
+PF;PF-07-01;Legislação especial;Segurança privada e produtos químicos;PF-LEG-001, LEG-001, LEG-002, LEG-003;Conferir conteúdo do grupo;Pendente
+PF;PF-07-02;Legislação especial;Migração e drogas;PF-LEG-001, LEG-001, LEG-002, LEG-003;Conferir conteúdo do grupo;Pendente
+PF;PF-07-03;Legislação especial;Tortura, ECA, armas e meio ambiente;PF-LEG-001, LEG-001, LEG-002, LEG-003;Conferir conteúdo do grupo;Pendente
+PF;PF-07-04;Legislação especial;Infrações interestaduais e internacionais;PF-LEG-001, LEG-001, LEG-002, LEG-003;Conferir conteúdo do grupo;Pendente
+PF;PF-07-05;Legislação especial;Identificação civil, CPF e carteira de identidade;PF-LEG-001, LEG-001, LEG-002, LEG-003;Conferir conteúdo do grupo;Pendente
+PF;PF-07-06;Legislação especial;Convenção sobre crime cibernético;PF-LEG-001, LEG-001, LEG-002, LEG-003;Conferir conteúdo do grupo;Pendente
+PF;PF-08-01;Estatística;Estatística descritiva e exploração de dados;EST-001, EST-002;Conferir conteúdo do grupo;Pendente
+PF;PF-08-02;Estatística;Probabilidade e variáveis aleatórias;EST-001, EST-002, EST-003;Conferir conteúdo do grupo;Pendente
+PF;PF-08-03;Estatística;Distribuições e amostragem;EST-001, EST-002;Conferir conteúdo do grupo;Pendente
+PF;PF-08-04;Estatística;Estimação e testes de hipóteses;EST-001, EST-002;Conferir conteúdo do grupo;Pendente
+PF;PF-08-05;Estatística;Regressão linear, análise de variância e resíduos;EST-001, EST-002;Conferir conteúdo do grupo;Pendente
+PF;PF-09-01;Raciocínio lógico;Argumentação e proposições;RL-001, RL-003;Conferir conteúdo do grupo;Pendente
+PF;PF-09-02;Raciocínio lógico;Tabelas-verdade, equivalências e Morgan;RL-001, RL-003;Conferir conteúdo do grupo;Pendente
+PF;PF-09-03;Raciocínio lógico;Lógica de primeira ordem e diagramas;RL-001, RL-003;Conferir conteúdo do grupo;Pendente
+PF;PF-09-04;Raciocínio lógico;Contagem, probabilidade, conjuntos e problemas;RL-001, RL-003;Conferir conteúdo do grupo;Pendente
+PF;PF-10-01;Informática;Internet, sistemas operacionais, Office e LibreOffice;INF-001, INF-002;Conferir conteúdo do grupo;Pendente
+PF;PF-10-02;Informática;Redes, endereçamento, OSI e TCP/IP;INF-001, INF-002;Conferir conteúdo do grupo;Pendente
+PF;PF-10-03;Informática;Segurança, criptografia e autenticação;INF-001, INF-002;Conferir conteúdo do grupo;Pendente
+PF;PF-10-04;Informática;Nuvem e serviços;INF-001, INF-002;Conferir conteúdo do grupo;Pendente
+PF;PF-10-05;Informática;Sistemas, requisitos e ambientes;INF-001, INF-002;Conferir conteúdo do grupo;Pendente
+PF;PF-10-06;Informática;Bancos de dados, SQL e modelagem;INF-001, INF-002, INF-003;Conferir conteúdo do grupo;Pendente
+PF;PF-10-07;Informática;Dados, BI, mineração e big data;INF-001, INF-002;Conferir conteúdo do grupo;Pendente
+PF;PF-10-08;Informática;Python, R, API e ETL/ELT;INF-001, INF-002;Conferir conteúdo do grupo;Pendente
+PF;PF-10-09;Informática;IA, aprendizado de máquina e ferramentas;INF-001, INF-002;Conferir conteúdo do grupo;Pendente
+PF;PF-10-10;Informática;Metadados, biometria e acurácia;INF-001, INF-002;Conferir conteúdo do grupo;Pendente
+PF;PF-10-11;Informática;Protocolos, multimídia e colaboração;INF-001, INF-002;Conferir conteúdo do grupo;Pendente
+PF;PF-11-01;Contabilidade geral;Patrimônio, contas e plano de contas;CONT-001, CONT-002;Conferir conteúdo do grupo;Pendente
+PF;PF-11-02;Contabilidade geral;Atos e fatos contábeis;CONT-001, CONT-002;Conferir conteúdo do grupo;Pendente
+PF;PF-11-03;Contabilidade geral;Escrituração, lançamentos e regimes;CONT-001, CONT-002;Conferir conteúdo do grupo;Pendente
+PF;PF-11-04;Contabilidade geral;Operações, provisões e depreciação;CONT-001, CONT-002;Conferir conteúdo do grupo;Pendente
+PF;PF-11-05;Contabilidade geral;Balancete, balanço e DRE;CONT-001, CONT-002;Conferir conteúdo do grupo;Pendente
+PF;PF-11-06;Contabilidade geral;Lei 6.404/1976, CPC e NBC TSP;CONT-001, CONT-002;Conferir conteúdo do grupo;Pendente

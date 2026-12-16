@@ -1,0 +1,74 @@
+﻿concurso;codigo;disciplina;topico;candidatos;status;revisao
+PRF;PRF-01-01;Português;Interpretação, tipologia e gêneros;LP-001, LP-002, LP-003;Conferir conteúdo do grupo;Pendente
+PRF;PRF-01-02;Português;Ortografia e acentuação;LP-001, LP-002, LP-003;Conferir conteúdo do grupo;Pendente
+PRF;PRF-01-03;Português;Coesão, conectores e sentido;LP-001, LP-002, LP-003, LP-004;Conferir conteúdo do grupo;Pendente
+PRF;PRF-01-04;Português;Classes e flexão de palavras;LP-001, LP-002, LP-003;Conferir conteúdo do grupo;Pendente
+PRF;PRF-01-05;Português;Sintaxe, coordenação e subordinação;LP-001, LP-002, LP-003;Conferir conteúdo do grupo;Pendente
+PRF;PRF-01-06;Português;Pontuação, concordância e regência;LP-001, LP-002, LP-003;Conferir conteúdo do grupo;Pendente
+PRF;PRF-01-07;Português;Crase e colocação pronominal;LP-001, LP-002, LP-003;Conferir conteúdo do grupo;Pendente
+PRF;PRF-01-08;Português;Reescrita e equivalência;LP-001, LP-002, LP-003;Conferir conteúdo do grupo;Pendente
+PRF;PRF-01-09;Português;Redação oficial;LP-001, LP-002, LP-003;Conferir conteúdo do grupo;Pendente
+PRF;PRF-02-01;Raciocínio lógico-matemático;Equações, sistemas e funções;RL-001, RL-003;Conferir conteúdo do grupo;Pendente
+PRF;PRF-02-02;Raciocínio lógico-matemático;Razão, proporção, porcentagem e taxas;RL-001, RL-003;Conferir conteúdo do grupo;Pendente
+PRF;PRF-02-03;Raciocínio lógico-matemático;Sequências, PA e PG;RL-001, RL-003;Conferir conteúdo do grupo;Pendente
+PRF;PRF-02-04;Raciocínio lógico-matemático;Contagem, probabilidade e estatística;RL-001, RL-003;Conferir conteúdo do grupo;Pendente
+PRF;PRF-02-05;Raciocínio lógico-matemático;Conjuntos, escalas, geometria, áreas e volumes;RL-001, RL-003;Conferir conteúdo do grupo;Pendente
+PRF;PRF-03-01;Informática;Internet, intranet e ferramentas digitais;INF-001, INF-002;Conferir conteúdo do grupo;Pendente
+PRF;PRF-03-02;Informática;Sistemas operacionais e acesso remoto;INF-001, INF-002;Conferir conteúdo do grupo;Pendente
+PRF;PRF-03-03;Informática;Segurança da informação;INF-001, INF-002;Conferir conteúdo do grupo;Pendente
+PRF;PRF-03-04;Informática;Computação em nuvem;INF-001, INF-002;Conferir conteúdo do grupo;Pendente
+PRF;PRF-03-05;Informática;IoT, big data e inteligência artificial;INF-001, INF-002;Conferir conteúdo do grupo;Pendente
+PRF;PRF-04-01;Física;Cinemática escalar e vetorial;FIS-001, FIS-002;Conferir conteúdo do grupo;Pendente
+PRF;PRF-04-02;Física;Movimento circular e leis de Newton;FIS-001, FIS-002;Conferir conteúdo do grupo;Pendente
+PRF;PRF-04-03;Física;Trabalho, potência, energia e atrito;FIS-001, FIS-002;Conferir conteúdo do grupo;Pendente
+PRF;PRF-04-04;Física;Impulso, quantidade de movimento e colisões;FIS-001, FIS-002, FIS-003;Conferir conteúdo do grupo;Pendente
+PRF;PRF-05-01;Ética e cidadania;Ética, moral, valores e integridade;ETI-001;Conferir conteúdo do grupo;Pendente
+PRF;PRF-05-02;Ética e cidadania;Conduta e governança no serviço público;ETI-001;Conferir conteúdo do grupo;Pendente
+PRF;PRF-05-03;Ética e cidadania;Transparência, conflitos de interesses e nepotismo;ETI-001;Conferir conteúdo do grupo;Pendente
+PRF;PRF-06-01;Geopolítica;Território e organização do Estado;GEO-001;Conferir conteúdo do grupo;Pendente
+PRF;PRF-06-02;Geopolítica;Urbanização, população, migração e produção;GEO-001;Conferir conteúdo do grupo;Pendente
+PRF;PRF-06-03;Geopolítica;Transportes e inserção econômica internacional;GEO-001;Conferir conteúdo do grupo;Pendente
+PRF;PRF-06-04;Geopolítica;Biomas e gestão ambiental;GEO-001;Conferir conteúdo do grupo;Pendente
+PRF;PRF-07-01;Língua estrangeira;Inglês ou espanhol: interpretação e gramática aplicada;ING-001;Conferir conteúdo do grupo;Pendente
+PRF;PRF-08-01;Legislação de trânsito;CTB: sistema e competências;CTB-001, CTB-002, CTB-004, CTB-005;Conferir conteúdo do grupo;Pendente
+PRF;PRF-08-02;Legislação de trânsito;Normas de circulação e conduta;CTB-001, CTB-002, CTB-004, CTB-005;Conferir conteúdo do grupo;Pendente
+PRF;PRF-08-03;Legislação de trânsito;Sinalização, engenharia e educação;CTB-001, CTB-002, CTB-004, CTB-005;Conferir conteúdo do grupo;Pendente
+PRF;PRF-08-04;Legislação de trânsito;Veículos, registro e licenciamento;CTB-001, CTB-002, CTB-004, CTB-005;Conferir conteúdo do grupo;Pendente
+PRF;PRF-08-05;Legislação de trânsito;Habilitação e condutores;CTB-001, CTB-002, CTB-004, CTB-005;Conferir conteúdo do grupo;Pendente
+PRF;PRF-08-06;Legislação de trânsito;Infrações, penalidades e medidas administrativas;CTB-001, CTB-002, CTB-004, CTB-005, CTB-006;Conferir conteúdo do grupo;Pendente
+PRF;PRF-08-07;Legislação de trânsito;Processo administrativo e crimes de trânsito;CTB-001, CTB-002, CTB-004, CTB-005, CTB-006;Conferir conteúdo do grupo;Pendente
+PRF;PRF-08-08;Legislação de trânsito;Lei 5.970/1973 e resoluções CONTRAN do edital (conferir vigência individual);CTB-001, CTB-002, CTB-004, CTB-005;Conferir conteúdo do grupo;Pendente
+PRF;PRF-09-01;Direito Administrativo;Organização administrativa;DA-001, DA-002, DA-003;Conferir conteúdo do grupo;Pendente
+PRF;PRF-09-02;Direito Administrativo;Atos administrativos;DA-001, DA-002, DA-003;Conferir conteúdo do grupo;Pendente
+PRF;PRF-09-03;Direito Administrativo;Agentes públicos e regime jurídico;DA-001, DA-002, DA-003;Conferir conteúdo do grupo;Pendente
+PRF;PRF-09-04;Direito Administrativo;Poderes e abuso de poder;DA-001, DA-002, DA-003;Conferir conteúdo do grupo;Pendente
+PRF;PRF-09-05;Direito Administrativo;Controle e responsabilidade estatal;DA-001, DA-002, DA-003;Conferir conteúdo do grupo;Pendente
+PRF;PRF-09-06;Direito Administrativo;Licitações e contratos (atualizar regime legal);DA-001, DA-002, DA-003;Conferir conteúdo do grupo;Pendente
+PRF;PRF-09-07;Direito Administrativo;Carreira PRF e legislação específica;DA-001, DA-002, DA-003;Conferir conteúdo do grupo;Pendente
+PRF;PRF-10-01;Direito Constitucional;Direitos e garantias fundamentais;DC-001, DC-002, DC-003, DC-004;Conferir conteúdo do grupo;Pendente
+PRF;PRF-10-02;Direito Constitucional;Direitos sociais, nacionalidade e direitos políticos;DC-001, DC-002, DC-003, DC-004;Conferir conteúdo do grupo;Pendente
+PRF;PRF-10-03;Direito Constitucional;Segurança pública;DC-001, DC-002, DC-003, DC-004;Conferir conteúdo do grupo;Pendente
+PRF;PRF-10-04;Direito Constitucional;Ordem social;DC-001, DC-002, DC-003, DC-004;Conferir conteúdo do grupo;Pendente
+PRF;PRF-10-05;Direito Constitucional;Poder constituinte, emendas e organização dos poderes e do Estado;DC-001, DC-002, DC-003, DC-004;Conferir conteúdo do grupo;Pendente
+PRF;PRF-11-01;Direito Penal;Consumação, tentativa e institutos dos arts. 14–17;DP-001, DP-002, DP-003, DP-004, DP-005, DP-006, DP-007, DP-008, DP-010;Conferir conteúdo do grupo;Pendente
+PRF;PRF-11-02;Direito Penal;Princípios e aplicação da lei penal no tempo e espaço;DP-001, DP-002, DP-003, DP-004, DP-005, DP-006, DP-007, DP-008, DP-010;Conferir conteúdo do grupo;Pendente
+PRF;PRF-11-03;Direito Penal;Fato típico, dolo, culpa e erro de tipo;DP-001, DP-002, DP-003, DP-004, DP-005, DP-006, DP-007, DP-008, DP-010;Conferir conteúdo do grupo;Pendente
+PRF;PRF-11-04;Direito Penal;Ilicitude e excesso punível;DP-001, DP-002, DP-003, DP-004, DP-005, DP-006, DP-007, DP-008, DP-010;Conferir conteúdo do grupo;Pendente
+PRF;PRF-11-05;Direito Penal;Culpabilidade, imputabilidade e erro de proibição;DP-001, DP-002, DP-003, DP-004, DP-005, DP-006, DP-007, DP-008, DP-010;Conferir conteúdo do grupo;Pendente
+PRF;PRF-11-06;Direito Penal;Crimes contra a pessoa e patrimônio;DP-001, DP-002, DP-003, DP-004, DP-005, DP-006, DP-007, DP-008, DP-010;Conferir conteúdo do grupo;Pendente
+PRF;PRF-11-07;Direito Penal;Crimes contra a fé pública e administração pública;DP-001, DP-002, DP-003, DP-004, DP-005, DP-006, DP-007, DP-008, DP-010;Conferir conteúdo do grupo;Pendente
+PRF;PRF-11-08;Direito Penal;Punibilidade e extinção;DP-001, DP-002, DP-003, DP-004, DP-005, DP-006, DP-007, DP-008, DP-010;Conferir conteúdo do grupo;Pendente
+PRF;PRF-11-09;Direito Penal;Crimes sexuais e contra a incolumidade pública;DP-001, DP-002, DP-003, DP-004, DP-005, DP-006, DP-007, DP-008, DP-010;Conferir conteúdo do grupo;Pendente
+PRF;PRF-12-01;Direito Processual Penal;Ação penal e TCO;DPP-001, DPP-002, DPP-003;Conferir conteúdo do grupo;Pendente
+PRF;PRF-12-02;Direito Processual Penal;Atos processuais;DPP-001, DPP-002, DPP-003;Conferir conteúdo do grupo;Pendente
+PRF;PRF-12-03;Direito Processual Penal;Provas, local de crime e busca;DPP-001, DPP-002, DPP-003;Conferir conteúdo do grupo;Pendente
+PRF;PRF-12-04;Direito Processual Penal;Prisão e flagrante;DPP-001, DPP-002, DPP-003;Conferir conteúdo do grupo;Pendente
+PRF;PRF-12-05;Direito Processual Penal;Identificação criminal e diligências;DPP-001, DPP-002, DPP-003;Conferir conteúdo do grupo;Pendente
+PRF;PRF-13-01;Legislação especial;Identificação e documentos;LEG-001, LEG-002, LEG-003;Conferir conteúdo do grupo;Pendente
+PRF;PRF-13-02;Legislação especial;ECA, hediondos e juizados;LEG-001, LEG-002, LEG-003;Conferir conteúdo do grupo;Pendente
+PRF;PRF-13-03;Legislação especial;Tortura, ambiente, armas e drogas;LEG-001, LEG-002, LEG-003;Conferir conteúdo do grupo;Pendente
+PRF;PRF-13-04;Legislação especial;Organizações criminosas, SUSP e abuso de autoridade;LEG-001, LEG-002, LEG-003;Conferir conteúdo do grupo;Pendente
+PRF;PRF-13-05;Legislação especial;Competências PRF e decretos do edital;LEG-001, LEG-002, LEG-003;Conferir conteúdo do grupo;Pendente
+PRF;PRF-14-01;Direitos Humanos;Constituição e tratados;DH-001;Conferir conteúdo do grupo;Pendente
+PRF;PRF-14-02;Direitos Humanos;Declaração Universal;DH-001;Conferir conteúdo do grupo;Pendente
+PRF;PRF-14-03;Direitos Humanos;Convenção Americana;DH-001;Conferir conteúdo do grupo;Pendente

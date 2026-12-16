@@ -1,0 +1,55 @@
+﻿concurso;codigo;disciplina;topico;candidatos;status;revisao
+PPF;PPF-01-01;Português;Interpretação, tipologia e gêneros;LP-001, LP-002, LP-003;Conferir conteúdo do grupo;Pendente
+PPF;PPF-01-02;Português;Ortografia e acentuação;LP-001, LP-002, LP-003;Conferir conteúdo do grupo;Pendente
+PPF;PPF-01-03;Português;Coesão, conectores e sentido;LP-001, LP-002, LP-003, LP-004;Conferir conteúdo do grupo;Pendente
+PPF;PPF-01-04;Português;Classes e flexão de palavras;LP-001, LP-002, LP-003;Conferir conteúdo do grupo;Pendente
+PPF;PPF-01-05;Português;Sintaxe, coordenação e subordinação;LP-001, LP-002, LP-003;Conferir conteúdo do grupo;Pendente
+PPF;PPF-01-06;Português;Pontuação, concordância e regência;LP-001, LP-002, LP-003;Conferir conteúdo do grupo;Pendente
+PPF;PPF-01-07;Português;Crase e colocação pronominal;LP-001, LP-002, LP-003;Conferir conteúdo do grupo;Pendente
+PPF;PPF-01-08;Português;Reescrita e equivalência;LP-001, LP-002, LP-003;Conferir conteúdo do grupo;Pendente
+PPF;PPF-01-09;Português;Redação oficial;LP-001, LP-002, LP-003;Conferir conteúdo do grupo;Pendente
+PPF;PPF-02-01;Ética no serviço público;Ética, moral, cidadania e função pública;ETI-001;Conferir conteúdo do grupo;Pendente
+PPF;PPF-02-02;Ética no serviço público;Lei 8.112: procedimentos disciplinares e PAD;ETI-001;Conferir conteúdo do grupo;Pendente
+PPF;PPF-02-03;Ética no serviço público;Lei anticorrupção;ETI-001;Conferir conteúdo do grupo;Pendente
+PPF;PPF-03-01;Raciocínio lógico;Lógica, argumentação, proposições e equivalências;RL-001, RL-003;Conferir conteúdo do grupo;Pendente
+PPF;PPF-03-02;Raciocínio lógico;Lógica de primeira ordem e diagramas;RL-001, RL-003;Conferir conteúdo do grupo;Pendente
+PPF;PPF-03-03;Raciocínio lógico;Razões, proporções e porcentagens;RL-001, RL-003;Conferir conteúdo do grupo;Pendente
+PPF;PPF-03-04;Raciocínio lógico;Contagem, probabilidade e conjuntos;RL-001, RL-003;Conferir conteúdo do grupo;Pendente
+PPF;PPF-03-05;Raciocínio lógico;Problemas aritméticos, geométricos e matriciais;RL-001, RL-003;Conferir conteúdo do grupo;Pendente
+PPF;PPF-04-01;Informática;Internet, Windows e ferramentas digitais;INF-001, INF-002;Conferir conteúdo do grupo;Pendente
+PPF;PPF-04-02;Informática;Office e LibreOffice (retificação);INF-001, INF-002;Conferir conteúdo do grupo;Pendente
+PPF;PPF-04-03;Informática;Redes, VoIP e videoconferência;INF-001, INF-002;Conferir conteúdo do grupo;Pendente
+PPF;PPF-04-04;Informática;Segurança, armazenamento, replicação e backup;INF-001, INF-002;Conferir conteúdo do grupo;Pendente
+PPF;PPF-04-05;Informática;Power BI e banco de dados;INF-001, INF-002, INF-003;Conferir conteúdo do grupo;Pendente
+PPF;PPF-05-01;Direito Constitucional;Constituição, direitos fundamentais e organização estatal (conferir itens individuais);DC-001, DC-002, DC-003, DC-004;Conferir conteúdo do grupo;Pendente
+PPF;PPF-05-02;Direito Constitucional;Administração pública e segurança pública;DC-001, DC-002, DC-003, DC-004;Conferir conteúdo do grupo;Pendente
+PPF;PPF-06-01;Direito Administrativo;Lei 8.112 e poderes administrativos;DA-001, DA-002, DA-003;Conferir conteúdo do grupo;Pendente
+PPF;PPF-06-02;Direito Administrativo;Contratos, pregão e transferências (referência histórica, verificar vigência);DA-001, DA-002, DA-003;Conferir conteúdo do grupo;Pendente
+PPF;PPF-06-03;Direito Administrativo;Responsabilidade do Estado e Lei 9.784;DA-001, DA-002, DA-003;Conferir conteúdo do grupo;Pendente
+PPF;PPF-07-01;Direito Penal;Consumação, tentativa e institutos dos arts. 14–17;DP-001, DP-002, DP-003, DP-004, DP-005, DP-006, DP-007, DP-008, DP-010;Conferir conteúdo do grupo;Pendente
+PPF;PPF-07-02;Direito Penal;Aplicação e interpretação da lei penal;DP-001, DP-002, DP-003, DP-004, DP-005, DP-006, DP-007, DP-008, DP-010;Conferir conteúdo do grupo;Pendente
+PPF;PPF-07-03;Direito Penal;Fato típico, ilicitude e excesso;DP-001, DP-002, DP-003, DP-004, DP-005, DP-006, DP-007, DP-008, DP-010;Conferir conteúdo do grupo;Pendente
+PPF;PPF-07-04;Direito Penal;Crimes contra pessoa, patrimônio, fé pública e administração;DP-001, DP-002, DP-003, DP-004, DP-005, DP-006, DP-007, DP-008, DP-010;Conferir conteúdo do grupo;Pendente
+PPF;PPF-07-05;Direito Penal;Disposições constitucionais penais;DP-001, DP-002, DP-003, DP-004, DP-005, DP-006, DP-007, DP-008, DP-010;Conferir conteúdo do grupo;Pendente
+PPF;PPF-08-01;Direito Processual Penal;Lei processual e disposições preliminares;DPP-001, DPP-002, DPP-003;Conferir conteúdo do grupo;Pendente
+PPF;PPF-08-02;Direito Processual Penal;Inquérito e ação penal;DPP-001, DPP-002, DPP-003;Conferir conteúdo do grupo;Pendente
+PPF;PPF-08-03;Direito Processual Penal;Prisões, liberdade provisória e fiança;DPP-001, DPP-002, DPP-003;Conferir conteúdo do grupo;Pendente
+PPF;PPF-08-04;Direito Processual Penal;Crimes de responsabilidade funcional e habeas corpus;DPP-001, DPP-002, DPP-003;Conferir conteúdo do grupo;Pendente
+PPF;PPF-09-01;Direitos Humanos e participação social;Declaração Universal e direitos constitucionais;DH-001;Conferir conteúdo do grupo;Pendente
+PPF;PPF-09-02;Direitos Humanos e participação social;Regras mínimas da ONU para presos;DH-001;Conferir conteúdo do grupo;Pendente
+PPF;PPF-09-03;Direitos Humanos e participação social;PNDH e colegiados;DH-001;Conferir conteúdo do grupo;Pendente
+PPF;PPF-09-04;Direitos Humanos e participação social;Conselhos penitenciários e da comunidade;DH-001;Conferir conteúdo do grupo;Pendente
+PPF;PPF-10-01;Legislação especial;Organizações criminosas, lavagem e tortura;LEG-001, LEG-002, LEG-003;Conferir conteúdo do grupo;Pendente
+PPF;PPF-10-02;Legislação especial;Anticorrupção, abuso e improbidade;LEG-001, LEG-002, LEG-003;Conferir conteúdo do grupo;Pendente
+PPF;PPF-10-03;Legislação especial;Armas, drogas e pacote anticrime;LEG-001, LEG-002, LEG-003;Conferir conteúdo do grupo;Pendente
+PPF;PPF-11-01;Execução penal;LEP: objeto, condenado, assistência e trabalho;LEP-001, LEP-002, LEP-003;Conferir conteúdo do grupo;Pendente
+PPF;PPF-11-02;Execução penal;Direitos, deveres, disciplina, órgãos e estabelecimentos;LEP-001, LEP-002, LEP-003, LEP-004;Conferir conteúdo do grupo;Pendente
+PPF;PPF-11-03;Execução penal;Execução de penas e incidentes;LEP-001, LEP-002, LEP-003;Conferir conteúdo do grupo;Pendente
+PPF;PPF-11-04;Execução penal;Uso da força, visitas e atos penitenciários (conferir vigência);LEP-001, LEP-002, LEP-003;Conferir conteúdo do grupo;Pendente
+PPF;PPF-11-05;Execução penal;SUSP, atuação integrada e planos de política penitenciária;LEP-001, LEP-002, LEP-003;Conferir conteúdo do grupo;Pendente
+PPF;PPF-12-01;Sistema penitenciário federal;Regulamento penitenciário federal;SPF-001;Conferir conteúdo do grupo;Pendente
+PPF;PPF-12-02;Sistema penitenciário federal;Estrutura e carreiras históricas do DEPEN;SPF-001;Conferir conteúdo do grupo;Pendente
+PPF;PPF-12-03;Sistema penitenciário federal;Cooperação federativa;SPF-001;Conferir conteúdo do grupo;Pendente
+PPF;PPF-12-04;Sistema penitenciário federal;Transferência e inclusão de presos federais;SPF-001;Conferir conteúdo do grupo;Pendente
+PPF;PPF-12-05;Sistema penitenciário federal;Assistências e atos administrativos;SPF-001;Conferir conteúdo do grupo;Pendente
+PPF;PPF-12-06;Sistema penitenciário federal;Atualização complementar: Lei 14.875/2024 e SENAPPEN;SPF-001;Conferir conteúdo do grupo;Pendente

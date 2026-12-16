@@ -1,0 +1,65 @@
+﻿concurso;codigo;disciplina;topico;candidatos;status;revisao
+PMDF;PMDF-01-01;Português;Interpretação, tipologia e gêneros;LP-001, LP-002, LP-003;Conferir conteúdo do grupo;Pendente
+PMDF;PMDF-01-02;Português;Ortografia e acentuação;LP-001, LP-002, LP-003;Conferir conteúdo do grupo;Pendente
+PMDF;PMDF-01-03;Português;Coesão, conectores e sentido;LP-001, LP-002, LP-003, LP-004;Conferir conteúdo do grupo;Pendente
+PMDF;PMDF-01-04;Português;Classes e flexão de palavras;LP-001, LP-002, LP-003;Conferir conteúdo do grupo;Pendente
+PMDF;PMDF-01-05;Português;Sintaxe, coordenação e subordinação;LP-001, LP-002, LP-003;Conferir conteúdo do grupo;Pendente
+PMDF;PMDF-01-06;Português;Pontuação, concordância e regência;LP-001, LP-002, LP-003;Conferir conteúdo do grupo;Pendente
+PMDF;PMDF-01-07;Português;Crase e colocação pronominal;LP-001, LP-002, LP-003;Conferir conteúdo do grupo;Pendente
+PMDF;PMDF-01-08;Português;Reescrita e equivalência;LP-001, LP-002, LP-003;Conferir conteúdo do grupo;Pendente
+PMDF;PMDF-01-09;Português;Redação oficial;LP-001, LP-002, LP-003;Conferir conteúdo do grupo;Pendente
+PMDF;PMDF-01-10;Português;Paralelismo, sinonímia e antonímia;LP-001, LP-002, LP-003;Conferir conteúdo do grupo;Pendente
+PMDF;PMDF-02-01;Inglês;Compreensão de textos e vocabulário;ING-001;Conferir conteúdo do grupo;Pendente
+PMDF;PMDF-02-02;Inglês;Classes de palavras e pronomes;ING-001;Conferir conteúdo do grupo;Pendente
+PMDF;PMDF-02-03;Inglês;Tempos, aspectos e verbos modais;ING-001;Conferir conteúdo do grupo;Pendente
+PMDF;PMDF-02-04;Inglês;Voz passiva, orações, condicionais e discurso;ING-001;Conferir conteúdo do grupo;Pendente
+PMDF;PMDF-02-05;Inglês;Phrasal verbs, verb patterns e question tags;ING-001;Conferir conteúdo do grupo;Pendente
+PMDF;PMDF-03-01;Matemática e raciocínio lógico;Proposições, conectivos e equivalências;RL-001, RL-003;Conferir conteúdo do grupo;Pendente
+PMDF;PMDF-03-02;Matemática e raciocínio lógico;Argumentação e relações lógicas;RL-001, RL-003;Conferir conteúdo do grupo;Pendente
+PMDF;PMDF-03-03;Matemática e raciocínio lógico;Problemas matemáticos, conjuntos e contagem (detalhar Anexo I);RL-001, RL-003;Conferir conteúdo do grupo;Pendente
+PMDF;PMDF-04-01;Atualidades do DF e RIDE;História, geografia e aspectos sociais do DF;RIDE-001;Conferir conteúdo do grupo;Pendente
+PMDF;PMDF-04-02;Atualidades do DF e RIDE;RIDE, organização territorial, economia e políticas públicas;RIDE-001;Conferir conteúdo do grupo;Pendente
+PMDF;PMDF-05-01;Legislação aplicada à PMDF;Lei Orgânica do DF;PMDF-LEG-001;Conferir conteúdo do grupo;Pendente
+PMDF;PMDF-05-02;Legislação aplicada à PMDF;Leis 6.450/1977, 7.289/1984 e 12.086/2009;PMDF-LEG-001;Conferir conteúdo do grupo;Pendente
+PMDF;PMDF-05-03;Legislação aplicada à PMDF;Decretos 88.777/1983, 10.443/2020 e distrital 41.167/2020 (atualizar vigência);PMDF-LEG-001;Conferir conteúdo do grupo;Pendente
+PMDF;PMDF-06-01;Direito Constitucional e Direitos Humanos;Direitos e garantias fundamentais;DC-001, DC-002, DH-001, DC-003, DC-004;Conferir conteúdo do grupo;Pendente
+PMDF;PMDF-06-02;Direito Constitucional e Direitos Humanos;Direitos sociais, nacionalidade e direitos políticos;DC-001, DC-002, DH-001, DC-003, DC-004;Conferir conteúdo do grupo;Pendente
+PMDF;PMDF-06-03;Direito Constitucional e Direitos Humanos;Segurança pública;DC-001, DC-002, DH-001, DC-003, DC-004;Conferir conteúdo do grupo;Pendente
+PMDF;PMDF-06-04;Direito Constitucional e Direitos Humanos;Ordem social;DC-001, DC-002, DH-001, DC-003, DC-004;Conferir conteúdo do grupo;Pendente
+PMDF;PMDF-06-05;Direito Constitucional e Direitos Humanos;Constituição e poder constituinte;DC-001, DC-002, DH-001, DC-003, DC-004;Conferir conteúdo do grupo;Pendente
+PMDF;PMDF-06-06;Direito Constitucional e Direitos Humanos;Organização estatal, poderes, competências e remédios;DC-001, DC-002, DH-001, DC-003, DC-004;Conferir conteúdo do grupo;Pendente
+PMDF;PMDF-06-07;Direito Constitucional e Direitos Humanos;Tratados de DH e uso da força;DC-001, DC-002, DH-001, DC-003, DC-004;Conferir conteúdo do grupo;Pendente
+PMDF;PMDF-07-01;Direito Administrativo;Organização administrativa;DA-001, DA-002;Conferir conteúdo do grupo;Pendente
+PMDF;PMDF-07-02;Direito Administrativo;Atos administrativos;DA-001, DA-002;Conferir conteúdo do grupo;Pendente
+PMDF;PMDF-07-03;Direito Administrativo;Agentes públicos e regime jurídico;DA-001, DA-002;Conferir conteúdo do grupo;Pendente
+PMDF;PMDF-07-04;Direito Administrativo;Poderes e abuso de poder;DA-001, DA-002;Conferir conteúdo do grupo;Pendente
+PMDF;PMDF-07-05;Direito Administrativo;Controle e responsabilidade estatal;DA-001, DA-002;Conferir conteúdo do grupo;Pendente
+PMDF;PMDF-07-06;Direito Administrativo;Licitações e contratos (atualizar regime legal);DA-001, DA-002;Conferir conteúdo do grupo;Pendente
+PMDF;PMDF-07-07;Direito Administrativo;Improbidade, processo administrativo e LAI;DA-001, DA-002;Conferir conteúdo do grupo;Pendente
+PMDF;PMDF-07-08;Direito Administrativo;Serviços públicos e bens públicos;DA-001, DA-002;Conferir conteúdo do grupo;Pendente
+PMDF;PMDF-08-01;Direito Penal;Consumação, tentativa e institutos dos arts. 14–17;DP-001, DP-002, DP-003, DP-004, DP-005, DP-006, DP-007, DP-008, DP-010;Conferir conteúdo do grupo;Pendente
+PMDF;PMDF-08-02;Direito Penal;Princípios e aplicação da lei penal no tempo e espaço;DP-001, DP-002, DP-003, DP-004, DP-005, DP-006, DP-007, DP-008, DP-010;Conferir conteúdo do grupo;Pendente
+PMDF;PMDF-08-03;Direito Penal;Fato típico, dolo, culpa e erro de tipo;DP-001, DP-002, DP-003, DP-004, DP-005, DP-006, DP-007, DP-008, DP-010;Conferir conteúdo do grupo;Pendente
+PMDF;PMDF-08-04;Direito Penal;Ilicitude e excesso punível;DP-001, DP-002, DP-003, DP-004, DP-005, DP-006, DP-007, DP-008, DP-010;Conferir conteúdo do grupo;Pendente
+PMDF;PMDF-08-05;Direito Penal;Culpabilidade, imputabilidade e erro de proibição;DP-001, DP-002, DP-003, DP-004, DP-005, DP-006, DP-007, DP-008, DP-010;Conferir conteúdo do grupo;Pendente
+PMDF;PMDF-08-06;Direito Penal;Crimes contra a pessoa e patrimônio;DP-001, DP-002, DP-003, DP-004, DP-005, DP-006, DP-007, DP-008, DP-010;Conferir conteúdo do grupo;Pendente
+PMDF;PMDF-08-07;Direito Penal;Crimes contra a fé pública e administração pública;DP-001, DP-002, DP-003, DP-004, DP-005, DP-006, DP-007, DP-008, DP-010;Conferir conteúdo do grupo;Pendente
+PMDF;PMDF-08-08;Direito Penal;Crimes sexuais, paz pública, incolumidade e Estado Democrático;DP-001, DP-002, DP-003, DP-004, DP-005, DP-006, DP-007, DP-008, DP-010;Conferir conteúdo do grupo;Pendente
+PMDF;PMDF-08-09;Direito Penal;Contravenções e legislação criminal especial;DP-001, DP-002, DP-003, DP-004, DP-005, DP-006, DP-007, DP-008, DP-010;Conferir conteúdo do grupo;Pendente
+PMDF;PMDF-09-01;Direito Processual Penal;Lei processual, inquérito e ação penal;DPP-001, DPP-002, DPP-003;Conferir conteúdo do grupo;Pendente
+PMDF;PMDF-09-02;Direito Processual Penal;Jurisdição, competência e provas;DPP-001, DPP-002, DPP-003, DPP-004;Conferir conteúdo do grupo;Pendente
+PMDF;PMDF-09-03;Direito Processual Penal;Cautelares, prisão, liberdade e medidas reais;DPP-001, DPP-002, DPP-003;Conferir conteúdo do grupo;Pendente
+PMDF;PMDF-09-04;Direito Processual Penal;Procedimentos e nulidades;DPP-001, DPP-002, DPP-003;Conferir conteúdo do grupo;Pendente
+PMDF;PMDF-09-05;Direito Processual Penal;Prisão temporária, juizados, interceptação, Maria da Penha, organizações e identificação;DPP-001, DPP-002, DPP-003;Conferir conteúdo do grupo;Pendente
+PMDF;PMDF-10-01;Direito Penal Militar;Aplicação da lei penal militar, crime e imputabilidade;DPM-001;Conferir conteúdo do grupo;Pendente
+PMDF;PMDF-10-02;Direito Penal Militar;Concurso de agentes, penas e aplicação;DPM-001;Conferir conteúdo do grupo;Pendente
+PMDF;PMDF-10-03;Direito Penal Militar;Sursis, livramento e efeitos da condenação;DPM-001;Conferir conteúdo do grupo;Pendente
+PMDF;PMDF-10-04;Direito Penal Militar;Ação penal, punibilidade e crimes militares em tempo de paz;DPM-001;Conferir conteúdo do grupo;Pendente
+PMDF;PMDF-11-01;Direito Processual Penal Militar;Aplicação da lei processual militar;DPPM-001;Conferir conteúdo do grupo;Pendente
+PMDF;PMDF-11-02;Direito Processual Penal Militar;Polícia judiciária militar e IPM;DPPM-001;Conferir conteúdo do grupo;Pendente
+PMDF;PMDF-11-03;Direito Processual Penal Militar;Ação penal, competência, provas e procedimentos (detalhar Anexo I);DPPM-001;Conferir conteúdo do grupo;Pendente
+PMDF;PMDF-12-01;Criminologia;Conceito, objeto, método e funções;CRI-001;Conferir conteúdo do grupo;Pendente
+PMDF;PMDF-12-02;Criminologia;Escolas criminológicas;CRI-001;Conferir conteúdo do grupo;Pendente
+PMDF;PMDF-12-03;Criminologia;Estatística criminal e cifras;CRI-001;Conferir conteúdo do grupo;Pendente
+PMDF;PMDF-12-04;Criminologia;Sociologia, vitimologia e prevenção;CRI-001;Conferir conteúdo do grupo;Pendente
+PMDF;PMDF-12-05;Criminologia;Controle social e crimes de colarinho branco;CRI-001;Conferir conteúdo do grupo;Pendente
