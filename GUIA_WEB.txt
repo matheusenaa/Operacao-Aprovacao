@@ -1,0 +1,2 @@
+OPERAÇÃO APROVAÇÃO V0.99.22
+Abra a versão HTTPS. Android: menu do navegador, Adicionar à tela inicial ou Instalar, se disponível. iPhone: Safari, Compartilhar, Adicionar à Tela de Início. Dados locais: exporte backups em Configurações. Cache do núcleo depende do primeiro carregamento online. Anexos e fotos externas não são garantidos offline. Instalação ainda depende de validação em aparelho real.
