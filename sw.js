@@ -1,5 +1,5 @@
 "use strict";
-const CACHE="oa-shell-v09922-2";
+const CACHE="oa-shell-v09923-1";
 const CORE=["./index.html","./manifest.webmanifest","./oa-icon-192.png","./oa-icon-512.png"];
 self.addEventListener("install",e=>e.waitUntil(caches.open(CACHE).then(c=>c.addAll(CORE)).then(()=>self.skipWaiting())));
 self.addEventListener("activate",e=>e.waitUntil(caches.keys().then(keys=>Promise.all(keys.filter(k=>k.startsWith("oa-shell-")&&k!==CACHE).map(k=>caches.delete(k)))).then(()=>self.clients.claim())));
