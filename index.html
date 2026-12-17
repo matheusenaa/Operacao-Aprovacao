@@ -134,6 +134,13 @@ html[data-theme90="PMDF"]{--oa-photo:url("https://thumb.wikimedia.org/wikipedia/
 #summary13 .actionlink{width:100%;text-align:center}
 html{scroll-padding-top:calc(145px + env(safe-area-inset-top,0px))}
 }
+@media(min-width:801px){
+ body>.sidebar{align-self:stretch}
+ body>.sidebar .navlink{scroll-margin-top:135px}
+}
+@media(max-width:800px){
+ body>.sidebar:not(.oa-open){isolation:isolate;transform:translateZ(0)}
+}
 </style></head><body><div id="oaIntro" aria-hidden="true"><img width="192" height="192" alt="" src="./sentinela-192.png">Operação Aprovação</div><div class="oa-beta-note" hidden>Prévia de estudo; PDFs externos e PWA dependem do pacote completo.</div><nav aria-label="Navegação principal" class="sidebar"><button aria-controls="oaMobileLinks" aria-expanded="false" class="mobile-nav-toggle" id="oaMenu" type="button">☰   Central de Comando <span>▾</span></button><div class="brand"><img class="mark" src="./sentinela-192.png" alt="" width="44" height="44" style="flex:none;object-fit:contain;background:#000;border:0"/><div><b>OPERAÇÃO</b><br/>APROVAÇÃO <small>V1.3</small></div></div><div id="watch13" role="group" aria-label="Cronômetro de estudo">
 <button type="button" id="view13" aria-label="Abrir cronômetro e registro de sessão"><small>Cronômetro</small><strong id="time13">00:00:00</strong></button>
 <button type="button" id="toggle13">Iniciar</button>
